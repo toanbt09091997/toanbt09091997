@@ -41,6 +41,8 @@ Every starter below runs with pure Python 3 stdlib (zero API keys required):
 - **[clinicaltrials-pharma-mcp-starter](https://github.com/toanbt09091997/clinicaltrials-pharma-mcp-starter)** — Live ClinicalTrials.gov v2 recruiting trial & site contact finder CLI.
 - **[hackernews-remote-jobs-cli](https://github.com/toanbt09091997/hackernews-remote-jobs-cli)** — Live Hacker News "Who Is Hiring" remote developer job filter & CSV/JSON exporter.
 - **[eu-ted-gov-tenders-cli](https://github.com/toanbt09091997/eu-ted-gov-tenders-cli)** — Live European Union TED public procurement & government tender search CLI (TED API v3).
+- **[us-fda-recalls-510k-cli](https://github.com/toanbt09091997/us-fda-recalls-510k-cli)** — Live US openFDA Food/Drug/Device Recalls & 510(k) Medical Device Clearances CLI.
+- **[osv-cve-scanner-cli](https://github.com/toanbt09091997/osv-cve-scanner-cli)** — Live OSV.dev CVE/GHSA vulnerability scanner for `package.json`, `requirements.txt` & npm/PyPI packages.
 
 ---
 
