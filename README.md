@@ -32,6 +32,12 @@ Run on demand via REST API, n8n, Zapier, Make, or directly from **Claude Desktop
 
 ---
 
+## 🧪 Free Live Browser Tools (Zero Signup)
+- **[Online OSV.dev CVE & GHSA Scanner](https://toanbt09091997.github.io/tools/osv-cve-checker.html)** — Paste `package.json` or `requirements.txt` for instant CVE & fixed-version checks in your browser.
+- **[US openFDA Recalls & 510(k) Live Search](https://toanbt09091997.github.io/tools/fda-recalls-search.html)** — Live search across US FDA Food/Drug/Device Recalls & 510(k) Clearances with CSV/JSON export.
+
+---
+
 ## 🛠️ Free Open-Source CLIs & MCP Starters (Zero Dependencies)
 
 Every starter below runs with pure Python 3 stdlib (zero API keys required):
@@ -46,6 +52,7 @@ Every starter below runs with pure Python 3 stdlib (zero API keys required):
 - **[us-federal-register-cli](https://github.com/toanbt09091997/us-federal-register-cli)** — Live US Federal Register Executive Orders, Tariffs & SEC/FDA Regulatory Rules CLI.
 - **[huggingface-arxiv-radar-cli](https://github.com/toanbt09091997/huggingface-arxiv-radar-cli)** — Live trending Hugging Face models & newest arXiv AI/ML papers digest CLI.
 - **[github-trending-velocity-cli](https://github.com/toanbt09091997/github-trending-velocity-cli)** — Live GitHub breakout repository radar ranked by stars/day velocity (zero API key).
+- **[npm-pypi-health-cli](https://github.com/toanbt09091997/npm-pypi-health-cli)** — Live npm & PyPI package health, monthly download momentum & Google OSV.dev CVE auditor CLI.
 
 ---
 
