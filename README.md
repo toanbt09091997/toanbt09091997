@@ -36,6 +36,7 @@ Run on demand via REST API, n8n, Zapier, Make, or directly from **Claude Desktop
 - **[Online OSV.dev CVE & GHSA Scanner](https://toanbt09091997.github.io/tools/osv-cve-checker.html)** — Paste `package.json` or `requirements.txt` for instant CVE & fixed-version checks in your browser.
 - **[US openFDA Recalls & 510(k) Live Search](https://toanbt09091997.github.io/tools/fda-recalls-search.html)** — Live search across US FDA Food/Drug/Device Recalls & 510(k) Clearances with CSV/JSON export.
 - **[ClinicalTrials.gov v2 Study & Contact Finder](https://toanbt09091997.github.io/tools/clinicaltrials-search.html)** — Live recruiting clinical trials, pharma sponsors & coordinator emails with CSV/JSON export.
+- **[HN "Who Is Hiring" Remote Jobs Finder](https://toanbt09091997.github.io/tools/hn-remote-jobs.html)** — Live Hacker News remote engineering job filter with hiring email extraction & CSV/JSON export.
 
 ---
 
