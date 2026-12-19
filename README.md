@@ -45,8 +45,7 @@ Every starter below runs with pure Python 3 stdlib (zero API keys required):
 - **[osv-cve-scanner-cli](https://github.com/toanbt09091997/osv-cve-scanner-cli)** — Live Google OSV.dev CVE/GHSA vulnerability scanner CLI for `package.json` & `requirements.txt`.
 - **[us-federal-register-cli](https://github.com/toanbt09091997/us-federal-register-cli)** — Live US Federal Register Executive Orders, Tariffs & SEC/FDA Regulatory Rules CLI.
 - **[huggingface-arxiv-radar-cli](https://github.com/toanbt09091997/huggingface-arxiv-radar-cli)** — Live trending Hugging Face models & newest arXiv AI/ML papers digest CLI.
-- **[us-fda-recalls-510k-cli](https://github.com/toanbt09091997/us-fda-recalls-510k-cli)** — Live US openFDA Food/Drug/Device Recalls & 510(k) Medical Device Clearances CLI.
-- **[osv-cve-scanner-cli](https://github.com/toanbt09091997/osv-cve-scanner-cli)** — Live OSV.dev CVE/GHSA vulnerability scanner for `package.json`, `requirements.txt` & npm/PyPI packages.
+- **[github-trending-velocity-cli](https://github.com/toanbt09091997/github-trending-velocity-cli)** — Live GitHub breakout repository radar ranked by stars/day velocity (zero API key).
 
 ---
 
