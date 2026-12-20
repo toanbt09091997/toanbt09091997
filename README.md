@@ -42,6 +42,7 @@ Run on demand via REST API, n8n, Zapier, Make, or directly from **Claude Desktop
 - **[HuggingFace Trending AI Models Radar](https://toanbt09091997.github.io/tools/huggingface-ai-radar.html)** — Live trending open-weight LLMs, VLMs & speech models from Hugging Face Hub with CSV/JSON export.
 - **[npm & PyPI Package Health Auditor](https://toanbt09091997.github.io/tools/npm-pypi-health.html)** — Live 0–100 Health Score, release freshness, 30d downloads & Google OSV.dev CVE checks for npm/PyPI.
 - **[AI & arXiv Research Papers + BibTeX](https://toanbt09091997.github.io/tools/arxiv-ai-papers.html)** — Daily trending arXiv AI papers & OpenAlex scholarly search with 1-click BibTeX/CSV/JSON export.
+- **[B2B Domain DNS & SaaS Stack X-Ray](https://toanbt09091997.github.io/tools/domain-dns-rdap-xray.html)** — Bulk B2B email provider (MX), SPF/DMARC score, DNS host & verified SaaS stack detector with CSV/JSON export.
 
 ---
 
