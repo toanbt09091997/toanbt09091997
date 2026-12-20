@@ -39,6 +39,7 @@ Run on demand via REST API, n8n, Zapier, Make, or directly from **Claude Desktop
 - **[HN "Who Is Hiring" Remote Jobs Finder](https://toanbt09091997.github.io/tools/hn-remote-jobs.html)** — Live Hacker News remote engineering job filter with hiring email extraction & CSV/JSON export.
 - **[US Federal Register & Executive Orders Search](https://toanbt09091997.github.io/tools/federal-register-search.html)** — Live US Executive Orders, tariffs & agency regulations search with direct PDF links & CSV/JSON export.
 - **[GitHub Breakout Repos Velocity Radar](https://toanbt09091997.github.io/tools/github-velocity-radar.html)** — Live breakout open-source repository tracker ranked by stars/day velocity with CSV/JSON export.
+- **[HuggingFace Trending AI Models Radar](https://toanbt09091997.github.io/tools/huggingface-ai-radar.html)** — Live trending open-weight LLMs, VLMs & speech models from Hugging Face Hub with CSV/JSON export.
 
 ---
 
